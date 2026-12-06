@@ -16,7 +16,7 @@ imbalanced-learn>=0.12  # SMOTE / class weighting for heavy fraud class imbalanc
 joblib>=1.3             # model persistence
 
 # --- API ---
-fastapi>=0.110          # claim-scoring + review-queue endpoints
+fastapi>=0.165.0          # claim-scoring + review-queue endpoints
 uvicorn[standard]>=0.29 # ASGI server
 python-multipart>=0.0.9 # form / file uploads to the API
 
