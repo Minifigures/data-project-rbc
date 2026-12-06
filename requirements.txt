@@ -36,4 +36,4 @@ boto3>=1.34             # S3 + DynamoDB clients for the Lambda-ready pipeline
 
 # --- Optional LLM layer (document field extraction + plain-language rationale) ---
 # Kept OUT of the numeric score so scoring stays deterministic and auditable.
-anthropic>=0.25         # only used if ANTHROPIC_API_KEY is set
+anthropic>=2.16.0         # only used if ANTHROPIC_API_KEY is set
