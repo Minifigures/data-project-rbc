@@ -11,7 +11,7 @@ pydantic>=2.6,<3        # typed claim contracts and request/response models
 PyYAML>=6               # rule policy-as-code (fraud_policy.yaml)
 
 # --- Machine learning ---
-scikit-learn>=1.4       # IsolationForest (unsupervised), LogisticRegression / GradientBoosting (supervised baseline)
+scikit-learn>=1.9.1       # IsolationForest (unsupervised), LogisticRegression / GradientBoosting (supervised baseline)
 imbalanced-learn>=0.12  # SMOTE / class weighting for heavy fraud class imbalance
 joblib>=1.3             # model persistence
 
