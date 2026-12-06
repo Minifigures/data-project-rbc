@@ -55,3 +55,6 @@ desktop.ini
 
 # Interview-prep research artefact: keep private
 research_notes.md
+
+# security sweep
+*.key
