@@ -8,7 +8,7 @@ pyarrow>=14             # parquet read/write (columnar, S3-friendly store format
 
 # --- Schema + validation ---
 pydantic>=2.6,<3        # typed claim contracts and request/response models
-PyYAML>=6               # rule policy-as-code (fraud_policy.yaml)
+PyYAML>=6.0.4               # rule policy-as-code (fraud_policy.yaml)
 
 # --- Machine learning ---
 scikit-learn>=1.4       # IsolationForest (unsupervised), LogisticRegression / GradientBoosting (supervised baseline)
